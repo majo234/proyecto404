@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yo Digital-INICIO</title>
+    <script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=7otypBcChnNfuEWTO6Lbcz_UcxrirgBliF3KmHNCZmLJ_9jcmTpR4mGg62CFoc67ydjJxklYoydxBU2KP2xjd1dUA2GrQl-_gLnGKx-AuLhmQ-JiKo7oObf1Fj64GxQmXZN0blpen2X5RXBPG2nBiZFXA_5J1E5976_Qcvb9csZmgMFd8H76B-5TlowrCJq8" charset="UTF-8"></script><style>
+        body {
+            margin: 0;
+            font-family:, sans-serif;
+            background-image: url('https://i.pinimg.com/736x/3d/09/96/3d09962df187561863af3e77da7acb05.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            color:BLACK;
+        }
+
+        /* Título con animación */
+        h1 {
+            text-align: center;
+            font-size: 50px;
+            margin-top: 20px;
+            animation: mover 5s infinite alternate;
+        }
+
+        @keyframes mover {
+            0% { transform: translateX(-20px); }
+            100% { transform: translateX(20px); }
+        }
+
+        /* Menú */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            padding: 10px 15px;
+            background-color: rgba(0,0,0,0.5);
+            border-radius: 5px;
+            transition: background 0.5s;
+        }
+
+        nav a:hover {
+            background-color: rgba(255,255,255,0.3);
+        }
+
+        /* Imagen central */
+        .imagen-centro {
+            display: flex;
+            justify-content: center;
+            margin: 40px 0;
+        }
+
+        .imagen-centro img {
+            width: 300px;
+            border-radius: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .imagen-centro img:hover {
+            transform: scale(1.1);
+            box-shadow: 0px 0px 20px black;
+        }
+
+        /* Reseña */
+        .resena {
+            width: 80%;
+            margin: auto;
+            background-color: rgba(0,0,0,0.6);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>YO DIGITAL</h1>
+
+    <nav>
+        <a href="mimusica.html">Música</a>
+        <a href="peliculas.html">Películas</a>
+        <a href="deportes.html">Deportes</a>
+        <a href="libros.html">Libros</a>
+    </nav>
+
+    <div class="imagen-centro">
+        <img src="https://www.mirringo.com.co/Portals/mirringo/Images/articulos-actualidad-gatuna/mitos-sobre-los-gatos-negros-mala-suerte-o-fortuna/cual-es-la-leyenda-del-gato-negro.jpg?ver=Os4r0cL6uYjdS86yaRhZRQ%3D%3D">
+    </div>
+
+    <div class="resena">
+        <h2>Reseña</h2>
+        <p>Mi nombre es Maria José Alvarez Barcenas, tengo 15 años cumplo el primero de noviembre y tengo dos hermanos uno mayor de 20 años y uno menor de 8 años.
+           Algunas cosas que me gusta es pintar, hacer variedad de manualidades y escuchar musica.
+           tengo 4 mascotas dos perros y dos gatas.</p>
+    </div>
+
+</body>
+</html>
